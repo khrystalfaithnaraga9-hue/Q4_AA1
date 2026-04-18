@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>No Poverty Advocacy - Signup</title>
+</head>
+
+<body>
+
+<h2>Join the Fight Against Poverty</h2>
+<img id="BUlogo" src="BridgeUp Logo 2.0.jpg" alt="BridgeUp logo">
+<img id="NPlogo" src="No Poverty Logo.png" alt="No Poverty logo">
+<p>Be part of our mission to support Sustainable Development Goal 1: No Poverty.</p>
+
+<form onsubmit="return validateForm()">
+
+<!-- PERSONAL INFORMATION -->
+<h3>Personal Information</h3>
+
+Full Name:
+<input type="text" id="fullName" onblur="validateForm()">
+<span id="nameError"></span>
+
+Birthdate:
+<input type="date" id="birthdate">
+<span id="birthError"></span>
+
+Sex:
+<input type="radio" name="sex" value="male"> Male
+<input type="radio" name="sex" value="female"> Female
+<span id="sexError"></span>
+
+Email:
+<input type="email" id="email">
+<span id="emailError"></span>
+
+
+<!-- ACCOUNT DETAILS -->
+<h3>Account Details</h3>
+
+Username:
+<input type="text" id="username">
+<span id="userError"></span>
+
+Password:
+<input type="password" id="password">
+<span id="passError"></span>
+
+Confirm Password:
+<input type="password" id="confirmPassword">
+<span id="confirmError"></span>
+
+
+<!-- ADVOCACY QUESTIONS -->
+<h3>Advocacy Questions</h3>
+
+What poverty issue concerns you most?
+<select id="category">
+    <option value="">-- choose --</option>
+    <option value="hunger">Hunger</option>
+    <option value="education">Lack of Education</option>
+    <option value="unemployment">Unemployment</option>
+</select>
+<span id="categoryError"></span>
+
+How would you like to help?
+<input type="checkbox" name="interest" value="donate"> Donate
+<input type="checkbox" name="interest" value="volunteer"> Volunteer
+<input type="checkbox" name="interest" value="awareness"> Spread Awareness
+<span id="interestError"></span>
+
+How often do you participate in community outreach?
+<input type="radio" name="visit" value="often"> Often
+<input type="radio" name="visit" value="sometimes"> Sometimes
+<input type="radio" name="visit" value="rarely"> Rarely
+<span id="visitError"></span>
+
+
+<button type="submit">Be Part of the Change</button>
+
+<p id="successMessage"></p>
+
+</form>
+
+<br>
+<a href="https://khrystalfaithnaraga9-hue.github.io/project2q/index.html">
+Go to BridgeUp
+</a>
+
+<script src="script.js"></script>
+<link rel="stylesheet" href="style.css">
+
+
+
+</body>
+</html>
